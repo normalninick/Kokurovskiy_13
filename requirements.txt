@@ -1,0 +1,2 @@
+# Python 3.10 или новее.
+# Сторонние библиотеки не нужны: socket, threading и json входят в Python.
