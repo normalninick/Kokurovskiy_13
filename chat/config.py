@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-PROJECT_NAME = "Шеров_13"
+PROJECT_NAME = "Кокуросвкий_13"
 
 SERVER_BIND_HOST = "0.0.0.0"       # сервер принимает подключения со всех адресов
 DEFAULT_SERVER_HOST = "127.0.0.1"  # куда по умолчанию подключается клиент
